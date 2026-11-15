@@ -1,0 +1,23 @@
+{
+ "week": "2026-w47",
+ "items": [
+  {
+   "file": "tue-bg.png",
+   "prompt": "Clean modern tech illustration, dark navy background and electric blue palette, subtle depth: a glowing rising and falling line chart next to a circular gauge dial and a row of small glowing star shapes, soft light trails, no text, no logos, no people, large clean negative space on the left and top for a headline",
+   "width": 1536,
+   "height": 864
+  },
+  {
+   "file": "thu-bg.png",
+   "prompt": "Clean modern tech illustration, dark navy background and electric blue palette, subtle depth: a long glowing progress bar almost full with a small stack of glowing checklist sheets and a tiny app icon square piled at the end, soft light, no text, no logos, no people, large clean negative space on the left and top for a headline",
+   "width": 1536,
+   "height": 864
+  },
+  {
+   "file": "sat-bg.png",
+   "prompt": "Vertical clean modern tech illustration, dark navy and electric blue palette: a single glowing notification bell with a small glowing star badge floating in the lower half, soft light trails, subtle depth, no text, no letters, no logos, no people, large clean negative space at the top and center for headline text",
+   "width": 864,
+   "height": 1536
+  }
+ ]
+}
