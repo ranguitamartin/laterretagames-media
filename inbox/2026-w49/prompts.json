@@ -1,0 +1,23 @@
+{
+ "week": "2026-w49",
+ "items": [
+  {
+   "file": "tue-bg.png",
+   "prompt": "Clean modern tech illustration, dark navy background and electric blue palette, subtle depth: a single glowing envelope opening in the lower right, small glowing cards with simple line charts, star shapes and warning triangle floating out of it, soft light trails, no text, no letters, no numbers, no logos, no people, large clean negative space on the left and top for a headline",
+   "width": 1536,
+   "height": 864
+  },
+  {
+   "file": "thu-bg.png",
+   "prompt": "Clean modern tech illustration, dark navy background and electric blue palette, subtle depth: a huge intricate glowing machine of gears and circuits fading into the background, and in the lower right a small bright single volume slider control glowing warmly in the spotlight, no text, no letters, no numbers, no logos, no people, large clean negative space on the left and top for a headline",
+   "width": 1536,
+   "height": 864
+  },
+  {
+   "file": "sat-bg.png",
+   "prompt": "Vertical clean modern tech illustration, dark navy and electric blue palette: a workbench seen from the front in the lower third with three separate glowing objects, a small bar chart panel, a retro pixel soccer ball and a puzzle piece plug, soft light trails, subtle depth, no text, no letters, no logos, no people, large clean negative space at the top and center for headline text",
+   "width": 864,
+   "height": 1536
+  }
+ ]
+}
