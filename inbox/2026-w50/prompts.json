@@ -1,0 +1,8 @@
+{
+ "week": "2026-w50",
+ "items": [
+  {"file": "tue-bg.png", "prompt": "Clean modern tech illustration, dark navy background and electric blue palette, subtle depth: a glowing notification bell in the lower right with small glowing cards showing a downward arrow and a warning triangle floating out of it, soft light trails, no text, no letters, no numbers, no logos, no people, large clean negative space on the left and top for a headline", "width": 1536, "height": 864},
+  {"file": "thu-bg.png", "prompt": "Clean modern tech illustration, dark navy background and electric blue palette, subtle depth: a long vertical terminal-like panel in the lower right filled with abstract glowing lines of code that grow dimmer toward the bottom, a small bright cursor blinking at the end, soft light trails, no text, no letters, no numbers, no logos, no people, large clean negative space on the left and top for a headline", "width": 1536, "height": 864},
+  {"file": "sat-bg.png", "prompt": "Vertical clean modern tech illustration, dark navy and electric blue palette: in the lower third a small glowing plug-in puzzle piece resting on a workbench next to a tiny glowing label tag, soft light trails, subtle depth, no text, no letters, no logos, no people, large clean negative space at the top and center for headline text", "width": 864, "height": 1536}
+ ]
+}
