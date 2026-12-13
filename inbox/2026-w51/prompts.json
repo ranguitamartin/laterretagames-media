@@ -1,0 +1,23 @@
+{
+ "week": "2026-w51",
+ "items": [
+  {
+   "file": "tue-bg.png",
+   "prompt": "Clean modern tech illustration, dark navy background and electric blue palette: in the lower right a wide conical kitchen-style funnel shape, very broad round mouth on top and a thin short spout below, a crowd of many glowing dots pouring into the wide mouth and only three bright dots dropping out of the spout, soft light trails, no text, no letters, no numbers, no logos, no people, large clean negative space on the left and top",
+   "width": 1536,
+   "height": 864
+  },
+  {
+   "file": "thu-bg.png",
+   "prompt": "Clean modern tech illustration, dark navy background and electric blue palette, subtle depth: in the lower right a tall precarious tower of glowing abstract server blocks held up by one small strip of adhesive tape at the base, soft light, no text, no letters, no numbers, no logos, no people, large clean negative space on the left and top for a headline",
+   "width": 1536,
+   "height": 864
+  },
+  {
+   "file": "sat-bg.png",
+   "prompt": "Vertical clean modern tech illustration, dark navy and electric blue palette: in the lower third a generic smartphone with a blank screen lying flat, above it floating a glowing spirit level bubble, a simple compass needle and wavy signal lines, subtle depth, no text, no letters, no numbers, no logos, no people, large clean negative space at the top and center for headline text",
+   "width": 864,
+   "height": 1536
+  }
+ ]
+}
