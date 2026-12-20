@@ -1,0 +1,17 @@
+{
+ "week": "2026-w52",
+ "items": [
+  {
+   "file": "tue-bg.png",
+   "prompt": "Clean modern tech illustration, dark navy background and electric blue palette: in the lower right a stylized glowing world globe with a few small bright pins on different countries, next to it a short stack of floating translucent rectangular layers like version cards, one layer with a small cracked glowing edge, soft light trails, subtle depth, no text, no letters, no numbers, no logos, no people, large clean negative space on the left and top",
+   "width": 1536,
+   "height": 864
+  },
+  {
+   "file": "thu-bg.png",
+   "prompt": "Clean modern tech illustration, dark navy background and electric blue palette, cozy winter night: in the lower right a laptop on a desk with its glowing screen, a small snowflake shaped padlock resting on the keyboard, a mug of hot chocolate beside it, soft blue fairy lights draped along the back, gentle falling snow particles, no text, no letters, no numbers, no logos, no people, large clean negative space on the left and top for a headline",
+   "width": 1536,
+   "height": 864
+  }
+ ]
+}
