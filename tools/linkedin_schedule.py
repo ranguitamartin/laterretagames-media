@@ -15,7 +15,7 @@ NUNCA pulsa "Publicar": solo "Programar".
 
 Preparación (una vez):
   python3 -m venv .venv && .venv/bin/pip install playwright openpyxl
-  .venv/bin/playwright install chromium
+  (usa tu Chrome instalado; no hace falta descargar Chromium)
   .venv/bin/python tools/linkedin_schedule.py --login      # inicias sesión tú, a mano
 Uso:
   .venv/bin/python tools/linkedin_schedule.py --week 2026-w53            # DRY-RUN: rellena y para antes de "Programar"
@@ -58,11 +58,14 @@ def schedule_one(page, text, image, when, apply, debug):
     editor.click()
     page.keyboard.insert_text(text)  # insert_text evita pulsaciones una a una
     # la vista previa del enlace oculta la barra de medios: quitarla si aparece
-    for close in page.get_by_role("button", name=rx("Eliminar vista previa", "Remove preview", "Dismiss")).all():
-        try: close.click(timeout=1500)
-        except PWTimeout: pass
+    # (la tarjeta se carga a los pocos segundos; su botón se llama "Eliminar contenido multimedia")
+    try:
+        page.get_by_text(rx("Eliminar contenido multimedia", "Remove media")).first.click(timeout=8000)
+        page.wait_for_timeout(1000)
+    except PWTimeout:
+        pass
     if image:
-        page.get_by_role("button", name=rx("Añadir contenido multimedia", "Add media", "Photo")).first.click()
+        page.get_by_role("button", name=rx(r"^Añadir contenido$", r"^Add content$", "Añadir contenido multimedia", "Add media", "Photo")).first.click()
         page.locator("input[type=file]").first.set_input_files(str(image))
         page.get_by_role("button", name=rx(r"^Siguiente$", r"^Next$", r"^Listo$", r"^Done$")).first.click()
     page.get_by_role("button", name=rx("Programar publicaci", "Schedule post", "Schedule")).first.click()
@@ -83,6 +86,8 @@ def schedule_one(page, text, image, when, apply, debug):
         raise RuntimeError("la cabecera no muestra día/hora esperados; no se confirma")
     if not apply:
         page.screenshot(path=str(debug / f"dryrun-{when:%Y%m%d}.png"))
+        page.mouse.move(640, 400); page.mouse.wheel(0, 2000); page.wait_for_timeout(800)  # ver la imagen al final
+        page.screenshot(path=str(debug / f"dryrun-{when:%Y%m%d}-abajo.png"))
         page.keyboard.press("Escape")
         return False
     page.get_by_role("button", name=rx(r"^Programar$", r"^Schedule$")).first.click()
@@ -106,7 +111,7 @@ def main():
     url = f"https://www.linkedin.com/company/{a.company}/admin/page-posts/published/"
 
     with sync_playwright() as p:
-        ctx = p.chromium.launch_persistent_context(str(PROFILE), headless=False, viewport={"width": 1280, "height": 900})
+        ctx = p.chromium.launch_persistent_context(str(PROFILE), channel="chrome", headless=False, viewport={"width": 1280, "height": 900})
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
         if a.login:
             page.goto("https://www.linkedin.com/login")
